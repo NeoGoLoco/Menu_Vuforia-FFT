@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+  <Tracking>
+    <ImageTarget name="15" size="5.000000 3.579618" />
+    <ImageTarget name="14" size="5.000000 1.855376" />
+    <ImageTarget name="13" size="5.000000 4.403509" />
+    <ImageTarget name="12" size="5.000000 7.005044" />
+    <ImageTarget name="11" size="5.000000 4.419391" />
+    <ImageTarget name="10" size="5.000000 3.348083" />
+    <ImageTarget name="9" size="5.000000 2.309591" />
+    <ImageTarget name="8" size="5.000000 3.614232" />
+    <ImageTarget name="7" size="5.000000 3.823529" />
+    <ImageTarget name="6" size="5.000000 6.285378" />
+    <ImageTarget name="5" size="5.000000 4.297945" />
+    <ImageTarget name="4" size="5.000000 3.785000" />
+    <ImageTarget name="3" size="5.000000 5.005441" />
+    <ImageTarget name="2" size="5.000000 4.918301" />
+    <ImageTarget name="1" size="5.000000 12.161520" />
+  </Tracking>
+</QCARConfig>
